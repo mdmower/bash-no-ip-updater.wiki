@@ -1,0 +1,1 @@
+1. Configurable option to remove log lines older than X days
