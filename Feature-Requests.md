@@ -1,1 +1,2 @@
 1. Configurable option to remove log lines older than X days
+2. Option to disable (nochg) writes in log, i think this is unnecessary if a user runs the script every minute the log will be flooded with a lot of (nochg) lines making the log file big.
